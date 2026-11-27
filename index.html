@@ -1,148 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Web Profile</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <tittle>Profil Saya</title>
-        <link rel="stylesheet" href="style.css">
-</head>
+  <body class="page">
+    <header class="hero">
+      <div class="profile-content">
+        <span class="badge">Web Profile</span>
+        <h1 id="text1" class="judul judul-besar">Dhia ayu kirana</h1>
+        <p id="text2" class="judul">
+          Saya seorang siswa MAN 3 Tulungagung yang sedang belajar Rekayasa
+          Perangkat Lunak (RPL)
+        </p>
+      </div>
+      <img class="profile-photo" src="dhia.jpg" alt="photo profile" />
+    </header>
 
-<body>
-    <div class="page">
-        <header class="hero">
-            <div class="ptofile-content">
-                <span class="badge">Web Profile</span>
-                <h1 id="text1" class="judul-judul besar">Dhia Ayu Kirana</h1>
-                    <p id="text2" class="judul">
-                        Saya seorang siswa MAN 3 Tulungagung yang sedang
-                        belajar Rekayasa Perangkat Lunak (RPL)
-                    </p>
-                    <div>
-                        <img src="dhia.jpg">   
-        </header>
-        <main class="content-grid">
-        </main>
-    </div>
-</body>
+    <main class="content-grid">
+      <section class="card">
+        <h2>Hobi</h2>
+        <ul class="hobby-list">
+          <li>Berenang</li>
+          <li>Badminton</li>
+        </ul>
+      </section>
 
-</html>
-</section>
-<h2>Hobi</h2>
-<u1>
-    <li>Mendengarkan musik</li>
-    <li>Menulis</li>
-    <li>Membaca</li>
-</u1>
-</u1>
-</section>
-<section>
-    <h2>Media Sosial</h2>
-    <a href="https://instagram.com/dhjyaa.r" target="_blank"> @dhjyaa.r</a>
-    <a href="https://tiktok.com/kiiranaf" target="_blank"> @kiiranaf</a>
-</section>
-<form>
-    <label>Nama:</label>
-    <input type="text" placeholder="Masukkan Nama Anda!">
+      <section class="card">
+        <h2>Media Sosial</h2>
+        <div class="social-links">
+          <a href="#"> Youtube </a>
+          <a href="#">Instagram</a>
+          <a href="#">Tiktok</a>
+        </div>
+      </section>
 
-    <label>Pesan</label>
-    <input type="text" placeholder="Kirim pesan anda">
+      <section class="card form-card">
+        <h2>Kontak</h2>
+        <form>
+          <div class="field-group">
+            <label>Nama:</label>
+            <input type="text" placeholder="Masukkan nama anda!" />
+          </div>
+          <div class="field-group">
+            <label>Pesan</label>
+            <textarea rows="4" placeholder="Masukkan pesan anda!"></textarea>
+          </div>
+          <button type="submit">Kirim Pesan</button>
+        </form>
+      </section>
 
-    <button type="submit">kirim</button>
-</form>
-</section>
-<!--Jadwal Pelajaran-->
-<table border>
-    <thead>
-        <tr>
-            <th>Hari</th>
-            <th>Mata Pelajaran</th>
-        </tr>
-    </thead>
-
-    <body>
-        <tr>
-            <td rowspan="6">Senin</td>
-            <td>Sosiologi</td>
-        </tr>
-        <tr>
-            <td>Bahasa Inggris</td>
-        <tr>
-        </tr>
-        <td>Biologi</td>
-        </tr>
-        <tr>
-            <td>SKI</td>
-        </tr>
-        <tr>
-            <td>Akidah Akhlak</td>
-        </tr>
-        <tr>
-            <td rowspan="6">Selasa</td>
-            <td>Penjaskes</td>
-        </tr>
-        <tr>
-            <td>Kimia</td>
-        </tr>
-        <tr>
-            <td>Matematika</td>
-        </tr>
-        <tr>
-            <td>Sejarah</td>
-        </tr>
-        <tr>
-            <td>Pendidikan Pancasila</td>
-        </tr>
-        <tr>
-            <td>Bahasa Indonesia</td>
-        </tr>
-        <tr>
-            <td rowspan="4">Rabu</td>
-            <td>Al-Qur'an Hadist</td>
-        </tr>
-        <tr>
-            <td>Matematika TKA</td>
-        </tr>
-        <tr>
-            <td>Bahasa Arab</td>
-        </tr>
-        <tr>
-            <td>RPL</td>
-        </tr>
-        <tr>
-            <td rowspan="5">Kamis</td>
-            <td>Fiqih</td>
-        </tr>
-        <tr>
-            <td>Fisika</td>
-        </tr>
-        <tr>
-            <td>Matematika</td>
-        </tr>
-        <tr>
-            <td>Ekonomi</td>
-        </tr>
-        <tr>
-            <td>Bahasa Arab</td>
-        </tr>
-        <tr>
-            <td rowspan="5">Jumat</td>
-            <td>Geografi</td>
-        </tr>
-        <tr>
-            <td>Koding</td>
-        </tr>
-        <tr>
-            <td>Bahasa Indonesia</td>
-        </tr>
-        <tr>
-            <td>Seni Budaya</td>
-        </tr>
-        <tr>
-            <td>Bahasa Inggris</td>
-
-
-
-        </tr>
-</table>
-</body>
+      <section class="card schedule-card">
+        <h2>Jadwal Pelajaran</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Hari</th>
+              <th>Mata Pelajaran</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td rowspan="3">Senin</td>
+              <td>Matematika</td>
+            </tr>
+            <tr>
+              <td>Bahasa Inggris</td>
+            </tr>
+            <tr>
+              <td>Bahasa Indonesia</td>
+            </tr>
+            <tr>
+              <td rowspan="2">Selasa</td>
+              <td>Matematika</td>
+            </tr>
+            <tr>
+              <td>Bahasa Inggris</td>
+            </tr>
+            <tr>
+              <td rowspan="3">Rabu</td>
+              <td>Bahasa Jawa</td>
+            </tr>
+            <tr>
+              <td>Bahasa Indonesia</td>
+            </tr>
+            <tr>
+              <td>Bahasa Indonesia</td>
+            </tr>
+            <tr>
+              <td rowspan="3">Kamis</td>
+              <td>Bahasa Jawa</td>
+            </tr>
+            <tr>
+              <td>Bahasa Indonesia</td>
+            </tr>
+            <tr>
+              <td>Bahasa Indonesia</td>
+            </tr>
+            <tr>
+              <td rowspan="4">Jumat</td>
+              <td>Bahasa Jawa</td>
+            </tr>
+            <tr>
+              <td>Bahasa Indonesia</td>
+            </tr>
+            <tr>
+              <td>Bahasa Indonesia</td>
+            </tr>
+            <tr>
+              <td>Bahasa Indonesia</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+    <footer class="footer">
+      <p>&copy; 2024 Dhia ayu kirana. All rights reserved.</p>
+    </footer>
+  </body>
+    </html>
